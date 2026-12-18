@@ -1,0 +1,335 @@
+Как заменить фото своим:
+1. Положите файл в эту папку, имя латиницей, например monstera.jpg (лучше квадрат, около 800x800).
+2. Добавьте строку в list.json: {"код растения": "monstera.jpg"}
+
+Код — название
+ficus-benjamina — Фикус Бенджамина
+ficus-lyrata — Фикус лировидный
+ficus-elastica — Фикус каучуконосный
+monstera-deliciosa — Монстера делициоза
+dracaena-trifasciata — Сансевиерия
+epipremnum-aureum — Эпипремнум (потос)
+zamioculcas-zamiifolia — Замиокулькас
+philodendron-hederaceum — Филодендрон
+dieffenbachia-seguine — Диффенбахия
+dracaena-marginata — Драцена окаймлённая
+yucca-gigantea — Юкка
+chlorophytum-comosum — Хлорофитум
+codiaeum-variegatum — Кротон
+heptapleurum-arboricola — Шеффлера
+fatsia-japonica — Фатсия японская
+aspidistra-elatior — Аспидистра
+chamaedorea-elegans — Хамедорея
+cycas-revoluta — Цикас
+beaucarnea-recurvata — Нолина (бокарнея)
+syngonium-podophyllum — Сингониум
+aglaonema-commutatum — Аглаонема
+peperomia-obtusifolia — Пеперомия
+tradescantia-fluminensis — Традесканция
+tradescantia-zebrina — Зебрина
+tradescantia-pallida — Сеткреазия пурпурная
+hedera-helix — Плющ обыкновенный
+coleus-scutellarioides — Колеус
+spathiphyllum-wallisii — Спатифиллум
+goeppertia-spp — Калатея
+maranta-leuconeura — Маранта
+stromanthe-thalia — Строманта
+anthurium-andraeanum — Антуриум
+hypoestes-phyllostachya — Гипоэстес
+nephrolepis-exaltata — Папоротник нефролепис
+adiantum-raddianum — Адиантум комнатный
+aloe-vera — Алоэ вера
+echeveria-elegans — Эхеверия
+haworthiopsis-attenuata — Хавортия
+kalanchoe-blossfeldiana — Каланхоэ Блоссфельда
+lithops-spp — Литопсы
+conophytum-spp — Конофитум
+pleiospilos-nelii — Плейоспилос
+faucaria-tigrina — Фаукария
+delosperma-cooperi — Дельосперма
+lampranthus-spectabilis — Лампрантус
+mesembryanthemum-cordifolium — Аптения
+mesembryanthemum-crystallinum — Месембриантемум хрустальный
+hoya-carnosa — Хойя
+mammillaria-spp — Маммиллярия
+echinopsis-spp — Эхинопсис
+ferocactus-spp — Ферокактус
+parodia-spp — Пародия
+parodia-ottonis — Нотокактус
+astrophytum-spp — Астрофитум
+pelecyphora-aselliformis — Пелецифора
+turbinicarpus-spp — Турбиникарпус
+rhipsalis-baccifera — Рипсалис
+schlumbergera-truncata — Шлюмбергера (декабрист)
+hatiora-salicornioides — Хатиора
+epiphyllum-spp — Эпифиллум
+rhipsalidopsis-gaertneri — Пасхальный кактус (рипсалидопсис)
+aeschynanthus-radicans — Эсхинантус
+pelargonium-zonale — Герань (пеларгония)
+streptocarpus-ionanthus — Фиалка узамбарская
+begonia-spp — Бегония комнатная
+stephanotis-floribunda — Стефанотис
+jasminum-polyanthum — Жасмин многоцветковый
+gardenia-jasminoides — Гардения
+rhododendron-simsii — Азалия комнатная
+camellia-japonica — Камелия
+hibiscus-rosa-sinensis — Гибискус китайский
+passiflora-caerulea — Пассифлора
+bougainvillea-glabra — Бугенвиллея
+streptocarpus-hybridus — Стрептокарпус
+sinningia-speciosa — Глоксиния
+kohleria-spp — Колерия
+achimenes-spp — Ахименес
+columnea-spp — Колумнея
+nematanthus-spp — Нематантус
+phalaenopsis-hybridus — Фаленопсис (орхидея)
+dendrobium-nobile — Дендробиум
+betula-pendula-o — Берёза повислая
+quercus-robur-o — Дуб черешчатый
+acer-platanoides-o — Клён остролистный
+tilia-cordata-o — Липа мелколистная
+sorbus-aucuparia-o — Рябина обыкновенная
+prunus-padus-o — Черёмуха
+malus-domestica-o — Яблоня домашняя
+pyrus-communis-o — Груша
+prunus-domestica-o — Слива домашняя
+prunus-cerasus-o — Вишня обыкновенная
+prunus-cerasifera-o — Алыча
+prunus-armeniaca-o — Абрикос (юг)
+prunus-persica-o — Персик (юг)
+juglans-regia-o — Грецкий орех (юг)
+aesculus-hippocastanum-o — Каштан конский
+populus-nigra-o — Тополь
+salix-alba-o — Ива белая
+populus-tremula-o — Осина
+alnus-incana-o — Ольха серая
+ulmus-laevis-o — Вяз гладкий
+fraxinus-excelsior-o — Ясень обыкновенный
+larix-sibirica-o — Лиственница сибирская
+pinus-sylvestris-o — Сосна обыкновенная
+picea-abies-o — Ель обыкновенная
+abies-sibirica-o — Пихта сибирская
+pinus-sibirica-o — Кедр сибирский (кедровая сосна)
+thuja-occidentalis-o — Туя западная
+juniperus-communis-o — Можжевельник
+chamaecyparis-pisifera-o — Кипарисовик горохоплодный
+taxus-baccata-o — Тис ягодный
+ribes-nigrum-o — Смородина чёрная
+ribes-rubrum-o — Смородина красная
+ribes-rubrum-alba-o — Смородина белая
+ribes-uva-crispa-o — Крыжовник
+rubus-idaeus-o — Малина
+rubus-fruticosus-o — Ежевика
+lonicera-caerulea-o — Жимолость съедобная
+amelanchier-spicata-o — Ирга
+aronia-melanocarpa-o — Арония черноплодная
+hippophae-rhamnoides-o — Облепиха
+berberis-thunbergii-o — Барбарис
+cotoneaster-lucidus-o — Кизильник блестящий
+spiraea-japonica-o — Спирея
+deutzia-scabra-o — Дейция
+weigela-florida-o — Вейгела
+philadelphus-coronarius-o — Чубушник
+hydrangea-arborescens-o — Гортензия древовидная
+hydrangea-paniculata-o — Гортензия метельчатая
+hydrangea-macrophylla-o — Гортензия крупнолистная
+syringa-vulgaris-o — Сирень обыкновенная
+forsythia-intermedia-o — Форзиция
+buddleja-davidii-o — Буддлея Давида
+viburnum-opulus-o — Калина обыкновенная
+sambucus-nigra-o — Бузина чёрная
+rosa-majalis-o — Шиповник
+crataegus-sanguinea-o — Боярышник
+prunus-spinosa-o — Тёрн
+prunus-cerasifera-nigra-o — Алыча декоративная
+cotinus-coggygria-o — Скумпия
+tamarix-ramosissima-o — Тамарикс
+dasiphora-fruticosa-o — Лапчатка кустарниковая
+cornus-alba-o — Дёрен белый
+symphoricarpos-albus-o — Снежноягодник
+berberis-aquifolium-o — Магония падуболистная
+ilex-aquifolium-o — Падуб
+pieris-japonica-o — Пиерис японский
+rhododendron-catawbiense-o — Рододендрон (зимостойкие сорта)
+rhododendron-luteum-o — Азалия садовая листопадная
+jasminum-officinale-o — Жасмин лекарственный (юг)
+hosta-spp-o — Хоста
+astilbe-arendsii-o — Астильба
+paeonia-lactiflora-o — Пион молочноцветковый
+iris-sibirica-o — Ирис сибирский
+hemerocallis-hybrida-o — Лилейник
+phlox-paniculata-o — Флокс метельчатый
+delphinium-cultorum-o — Дельфиниум
+aconitum-napellus-o — Аконит
+rudbeckia-fulgida-o — Рудбекия
+echinacea-purpurea-o — Эхинацея
+gaillardia-aristata-o — Гайлардия
+coreopsis-verticillata-o — Кореопсис
+achillea-millefolium-o — Тысячелистник
+sedum-hylotelephium-o — Очиток (седум)
+sempervivum-tectorum-o — Молодило
+heuchera-hybrida-o — Гейхера
+heucherella-o — Гейхерелла
+tiarella-cordifolia-o — Тиарелла
+brunnera-macrophylla-o — Бруннера
+pulmonaria-officinalis-o — Медуница
+astrantia-major-o — Астранция
+centaurea-montana-o — Василёк многолетний
+leucanthemum-vulgare-o — Нивяник
+tanacetum-coccineum-o — Пиретрум
+matricaria-chamomilla-o — Ромашка аптечная
+lavandula-angustifolia-o — Лаванда узколистная
+salvia-nemorosa-o — Шалфей дубравный
+nepeta-faassenii-o — Котовник
+monarda-didyma-o — Монарда
+liatris-spicata-o — Лиатрис
+veronica-spicata-o — Вероника
+epimedium-spp-o — Горянка (эпимедиум)
+lamprocapnos-spectabilis-o — Дицентра
+trollius-europaeus-o — Купальница
+aquilegia-vulgaris-o — Водосбор (аквилегия)
+primula-vulgaris-o — Примула
+helleborus-niger-o — Морозник
+hepatica-nobilis-o — Печёночница
+myosotis-sylvatica-o — Незабудка
+viola-odorata-o — Фиалка душистая
+convallaria-majalis-o — Ландыш майский
+polygonatum-multiflorum-o — Купена
+maianthemum-bifolium-o — Майник двулистный
+actaea-spicata-o — Воронец
+asarum-europaeum-o — Копытень (асарум)
+matteuccia-struthiopteris-o — Страусник
+athyrium-filix-femina-o — Кочедыжник женский
+dryopteris-filix-mas-o — Щитовник мужской
+polystichum-aculeatum-o — Многорядник
+adiantum-pedatum-o — Адиантум стоповидный (садовый)
+tulipa-gesneriana-o — Тюльпан
+narcissus-spp-o — Нарцисс
+hyacinthus-orientalis-o — Гиацинт
+crocus-vernus-o — Крокус
+muscari-armeniacum-o — Мускари
+puschkinia-scilloides-o — Пушкиния
+scilla-siberica-o — Пролеска
+scilla-luciliae-o — Хионодокса
+galanthus-nivalis-o — Подснежник
+leucojum-vernum-o — Белоцветник
+fritillaria-meleagris-o — Рябчик
+lilium-spp-o — Лилия
+allium-giganteum-o — Аллиум (декоративный лук)
+gladiolus-hybridus-o — Гладиолус
+freesia-hybrida-o — Фрезия
+ixia-spp-o — Иксия
+gladiolus-murielae-o — Ацидантера
+tigridia-pavonia-o — Тигридия
+crocosmia-crocosmiiflora-o — Крокосмия
+sparaxis-tricolor-o — Спараксис
+tritonia-crocata-o — Тритония
+petunia-atkinsiana-o — Петуния
+calibrachoa-hybrida-o — Калибрахоа
+petunia-surfinia-o — Сурфиния
+begonia-semperflorens-o — Бегония вечноцветущая
+tagetes-patula-o — Бархатцы
+zinnia-elegans-o — Цинния
+cosmos-bipinnatus-o — Космея
+callistephus-chinensis-o — Астра однолетняя
+dahlia-variabilis-o — Георгина однолетняя
+antirrhinum-majus-o — Львиный зев
+lobularia-maritima-o — Алиссум
+ageratum-houstonianum-o — Агератум
+verbena-hybrida-o — Вербена
+salvia-splendens-o — Сальвия сверкающая
+celosia-argentea-o — Целозия
+amaranthus-caudatus-o — Амарант
+bassia-scoparia-o — Кохия
+brassica-oleracea-o — Декоративная капуста
+ricinus-communis-o — Клещевина
+datura-spp-o — Дурман
+nicotiana-alata-o — Табак душистый
+ipomoea-purpurea-o — Ипомея
+cobaea-scandens-o — Кобея
+thunbergia-alata-o — Тунбергия
+tropaeolum-majus-o — Настурция
+lathyrus-odoratus-o — Душистый горошек (чина)
+convolvulus-tricolor-o — Вьюнок трёхцветный
+ipomoea-quamoclit-o — Квамоклит
+ipomoea-batatas-o — Ипомея батат
+phaseolus-coccineus-o — Декоративная фасоль
+rosa-hybrida-tea-o — Роза чайно-гибридная
+rosa-floribunda-o — Роза флорибунда
+rosa-climber-o — Роза плетистая
+rosa-groundcover-o — Роза почвопокровная
+rosa-rugosa-o — Роза морщинистая
+rosa-shrub-o — Парковая роза (шраб)
+rosa-chinensis-minima — Роза комнатная
+clematis-hybrida-o — Клематис гибридный
+clematis-tangutica-o — Клематис тангутский
+vitis-vinifera-o — Виноград культурный
+parthenocissus-quinquefolia-o — Девичий виноград
+actinidia-kolomikta-o — Актинидия коломикта
+schisandra-chinensis-o — Лимонник китайский
+lonicera-caprifolium-o — Жимолость каприфоль
+humulus-lupulus-o — Хмель обыкновенный
+celastrus-orbiculatus-o — Древогубец
+solanum-lycopersicum-o — Томат
+cucumis-sativus-o — Огурец
+capsicum-annuum-o — Перец сладкий
+solanum-melongena-o — Баклажан
+solanum-tuberosum-o — Картофель
+daucus-carota-o — Морковь
+beta-vulgaris-o — Свёкла
+brassica-oleracea-var-capitata-o — Капуста белокочанная
+brassica-oleracea-var-italica-o — Брокколи
+allium-cepa-o — Лук репчатый
+allium-sativum-o — Чеснок озимый
+cucurbita-pepo-o — Кабачок
+cucurbita-maxima-o — Тыква
+pisum-sativum-o — Горох
+phaseolus-vulgaris-o — Фасоль овощная
+raphanus-sativus-o — Редис
+lactuca-sativa-o — Салат листовой
+spinacia-oleracea-o — Шпинат
+fragaria-ananassa-o — Клубника садовая
+fragaria-vesca-o — Земляника ремонтантная
+rheum-rhabarbarum-o — Ревень
+asparagus-officinalis-o — Спаржа
+ocimum-basilicum-o — Базилик
+anethum-graveolens-o — Укроп
+petroselinum-crispum-o — Петрушка
+coriandrum-sativum-o — Кинза (кориандр)
+mentha-piperita-o — Мята перечная
+melissa-officinalis-o — Мелисса
+thymus-vulgaris-o — Тимьян
+origanum-vulgare-o — Душица (орегано)
+salvia-rosmarinus-o — Розмарин
+salvia-officinalis-o — Шалфей лекарственный
+artemisia-dracunculus-o — Эстрагон
+allium-schoenoprasum-o — Шнитт-лук
+rumex-acetosa-o — Щавель
+levisticum-officinale-o — Любисток
+laurus-nobilis — Лавр благородный
+satureja-hortensis-o — Чабер
+citrus-limon — Лимон комнатный
+citrus-reticulata — Мандарин комнатный
+coffea-arabica — Кофе аравийский
+punica-granatum — Гранат карликовый
+persea-americana — Авокадо
+musa-acuminata — Банан комнатный
+strelitzia-reginae — Стрелиция
+phoenix-canariensis — Финиковая пальма
+howea-forsteriana — Ховея
+pandanus-veitchii — Пандан
+ficus-microcarpa — Фикус микрокарпа (бонсай)
+crassula-ovata — Крассула (денежное дерево)
+euphorbia-trigona — Молочай трёхгранный
+euphorbia-pulcherrima — Пуансеттия
+pilea-peperomioides — Пилея (денежное растение)
+fittonia-albivenis — Фиттония
+alocasia-amazonica — Алоказия
+scindapsus-pictus — Сциндапсус расписной
+rhaphidophora-tetrasperma — Рафидофора
+cissus-rhombifolia — Циссус
+nerium-oleander — Олеандр
+hippeastrum-hybridum — Амариллис (гиппеаструм)
+cyclamen-persicum — Цикламен
+clivia-miniata — Кливия
+eucharis-grandiflora — Эухарис
